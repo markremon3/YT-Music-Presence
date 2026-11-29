@@ -1,0 +1,63 @@
+# Android/Gradle generated state
+.gradle/
+.kotlin/
+build/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+captures/
+
+# Android Studio and local machine configuration
+.idea/
+*.iml
+local.properties
+
+# Proprietary Discord Social SDK download (obtain separately through Discord)
+/DiscordSocialSdk-*/
+
+# Backups (never publish project backups)
+/GitHub_Upload_Package/
+/GitHub_Preparation_Backup/
+**/GitHub_Preparation_Backup/
+/Stable Backup/
+**/Stable Backup/
+**/backup/
+**/backups/
+**/*backup*/
+*.bak
+*.backup
+*.orig
+*.old
+
+# APK/AAB outputs, logs, and temporary files
+*.apk
+*.aab
+*.ap_
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Local signing credentials, keystores, keys, and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.crt
+*.cer
+*.mobileprovision
+keystore.properties
+key.properties
+signing.properties
+release-signing.properties
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
