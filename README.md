@@ -2,6 +2,7 @@
 
 YT Music Presence is a native Android application that detects playback in the official YouTube Music app and publishes it as Discord Rich Presence using Discord's official Social SDK. Playback detection runs locally through Android MediaSession APIs; the app does not depend on PlayPresence or a separate playback service.
 
+[Download YT Music Presence for Android](https://github.com/markremon3/YT-Music-Presence/releases/latest)
 **Repository:** [`markremon3/YT-Music-Presence`](https://github.com/markremon3/YT-Music-Presence) *(repository creation is pending)*  
 **APK downloads:** [GitHub Releases](https://github.com/markremon3/YT-Music-Presence/releases) *(no release APK is available yet)*  
 **Bug reports and requests:** [GitHub Issues](https://github.com/markremon3/YT-Music-Presence/issues) *(available after repository creation)*
